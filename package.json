@@ -1,0 +1,26 @@
+{
+  "name": "avtoikonom-e2e",
+  "version": "1.0.0",
+  "description": "E2E automation framework for Avtoikonom partner lifecycle",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --browser chrome",
+    "cy:run:headless": "cypress run --headless --browser chrome",
+    "test:e2e": "cypress run --spec cypress/e2e/partner-lifecycle.cy.ts --headless --browser chrome",
+    "lint:types": "tsc --noEmit"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@types/node": "^24.3.0",
+    "cypress": "^15.18.0",
+    "typescript": "^5.9.2"
+  }
+}

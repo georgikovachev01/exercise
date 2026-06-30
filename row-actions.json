@@ -1,0 +1,130 @@
+{
+  "mode": "table-row",
+  "rowHtml": "<tr data-row-key=\"862ab0ef-b139-4b57-a9b8-4fc33ad388eb\" class=\"ant-table-row ant-table-row-level-0 zp_yk\"><td class=\"ant-table-cell testid-requestNumberColumn ant-table-cell-fix-left ant-table-cell-fix-left-last\" style=\"position: sticky; left: 0px;\"><div class=\"YNRWQ\"><div class=\"acyQC\"><div class=\"Y2SU2\"><img src=\"https://s3.eu-central-1.amazonaws.com/avtoikonom-dev/media/partners/862ab0ef-b139-4b57-a9b8-4fc33ad388eb/be21f1b4-4765-4943-b712-b3ef7011e932.png\" class=\"oyZQv\" alt=\"car\" loading=\"lazy\"></div><div class=\"K7IBd\"><span class=\"Cq6YF\">QA Partner 1782818325389-grg8</span><ul class=\"ant-rate T90AB\" tabindex=\"0\" role=\"radiogroup\"><li class=\"ant-rate-star ant-rate-star-full\"><div role=\"radio\" aria-checked=\"true\" aria-posinset=\"1\" aria-setsize=\"5\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-full\"><div role=\"radio\" aria-checked=\"true\" aria-posinset=\"2\" aria-setsize=\"5\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-full\"><div role=\"radio\" aria-checked=\"true\" aria-posinset=\"3\" aria-setsize=\"5\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-full\"><div role=\"radio\" aria-checked=\"true\" aria-posinset=\"4\" aria-setsize=\"5\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-full\"><div role=\"radio\" aria-checked=\"true\" aria-posinset=\"5\" aria-setsize=\"5\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li></ul></div></div></div></td><td class=\"ant-table-cell testid-carColumn\"><div class=\"YNRWQ\">Manastirski Livadi, blvd. \"Bulgaria\" 69, 1404 Sofia, Bulgaria</div></td><td class=\"ant-table-cell testid-usersColumn\"><div class=\"YNRWQ\">+35988092425</div></td><td class=\"ant-table-cell testid-pickUpDateColumn\"><div class=\"YNRWQ\">QA Contact ZdDOF</div></td><td class=\"ant-table-cell testid-serviceTypeColumn\"><div class=\"YNRWQ\"><div class=\"SB1Op\"><span class=\"CxZJ6\">Шлайфане на глава</span></div></div></td><td class=\"ant-table-cell testid-carServiceColumn\"><div class=\"YNRWQ\"><div class=\"vh5hP\"><span class=\"nnxCT\">AUTOMATION SUBSCRIPTION TIER 65730</span></div></div></td><td class=\"ant-table-cell\"><div class=\"YNRWQ\"><div class=\"\"><ul class=\"ant-menu ant-menu-root ant-menu-vertical ant-menu-light\" role=\"menu\" tabindex=\"0\" data-menu-list=\"true\" style=\"width: 0px;\"><li class=\"ant-menu-submenu ant-menu-submenu-vertical\" role=\"none\"><div role=\"menuitem\" class=\"ant-menu-submenu-title\" tabindex=\"-1\" aria-expanded=\"false\" aria-haspopup=\"true\" data-menu-id=\"rc-menu-uuid-25042-1-menu\" aria-controls=\"rc-menu-uuid-25042-1-menu-popup\"><span class=\"ant-menu-title-content\"><img id=\"action-button\" src=\"/c1d9443a328ce30336f1c0c0c7abb5cf.svg\" alt=\"dots-icon\" loading=\"lazy\"></span></div></li></ul><div aria-hidden=\"true\" style=\"display: none;\"></div></div></div></td></tr>",
+  "allCells": [
+    {
+      "index": 0,
+      "text": "QA Partner 1782818325389-grg8",
+      "className": "ant-table-cell testid-requestNumberColumn ant-table-cell-fix-left ant-table-cell-fix-left-last",
+      "html": "<td class=\"ant-table-cell testid-requestNumberColumn ant-table-cell-fix-left ant-table-cell-fix-left-last\" style=\"position: sticky; left: 0px;\"><div class=\"YNRWQ\"><div class=\"acyQC\"><div class=\"Y2SU2\"><img src=\"https://s3.eu-central-1.amazonaws.com/avtoikonom-dev/media/partners/862ab0ef-b139-4b57-a9b8-4fc33ad388eb/be21f1b4-4765-4943-b712-b3ef7011e932.png\" class=\"oyZQv\" alt=\"car\" loading=\"lazy\"></div><div class=\"K7IBd\"><span class=\"Cq6YF\">QA Partner 1782818325389-grg8</span><ul class=\"ant-rate T90AB\" tabindex=\"0\" role=\"radiogroup\"><li class=\"ant-rate-star ant-rate-star-full\"><div role=\"radio\" aria-checked=\"true\" aria-posinset=\"1\" aria-setsize=\"5\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-full\"><div role=\"radio\" aria-checked=\"true\" aria-posinset=\"2\" aria-setsize=\"5\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div><div class=\"ant-rate-star-second\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17.5-9.5-33.7-27-36.3z\"></path></svg></span></div></div></li><li class=\"ant-rate-star ant-rate-star-full\"><div role=\"radio\" aria-checked=\"true\" aria-posinset=\"3\" aria-setsize=\"5\" tabindex=\"0\"><div class=\"ant-rate-star-first\"><span role=\"img\" aria-label=\"star\" class=\"anticon anticon-star\"><svg viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"star\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M908.1 353.1l-253.9-36.9L540.7 86.1c-3.1-6.3-8.2-11.4-14.5-14.5-15.8-7.8-35-1.3-42.9 14.5L369.8 316.2l-253.9 36.9c-7 1-13.4 4.3-18.3 9.3a32.05 32.05 0 00.6 45.3l183.7 179.1-43.4 252.9a31.95 31.95 0 0046.4 33.7L512 754l227.1 119.4c6.2 3.3 13.4 4.4 20.3 3.2 17.4-3 29.1-19.5 26.1-36.9l-43.4-252.9 183.7-179.1c5-4.9 8.3-11.3 9.3-18.3 2.7-17"
+    },
+    {
+      "index": 1,
+      "text": "Manastirski Livadi, blvd. \"Bulgaria\" 69, 1404 Sofia, Bulgaria",
+      "className": "ant-table-cell testid-carColumn",
+      "html": "<td class=\"ant-table-cell testid-carColumn\"><div class=\"YNRWQ\">Manastirski Livadi, blvd. \"Bulgaria\" 69, 1404 Sofia, Bulgaria</div></td>"
+    },
+    {
+      "index": 2,
+      "text": "+35988092425",
+      "className": "ant-table-cell testid-usersColumn",
+      "html": "<td class=\"ant-table-cell testid-usersColumn\"><div class=\"YNRWQ\">+35988092425</div></td>"
+    },
+    {
+      "index": 3,
+      "text": "QA Contact ZdDOF",
+      "className": "ant-table-cell testid-pickUpDateColumn",
+      "html": "<td class=\"ant-table-cell testid-pickUpDateColumn\"><div class=\"YNRWQ\">QA Contact ZdDOF</div></td>"
+    },
+    {
+      "index": 4,
+      "text": "Шлайфане на глава",
+      "className": "ant-table-cell testid-serviceTypeColumn",
+      "html": "<td class=\"ant-table-cell testid-serviceTypeColumn\"><div class=\"YNRWQ\"><div class=\"SB1Op\"><span class=\"CxZJ6\">Шлайфане на глава</span></div></div></td>"
+    },
+    {
+      "index": 5,
+      "text": "AUTOMATION SUBSCRIPTION TIER 65730",
+      "className": "ant-table-cell testid-carServiceColumn",
+      "html": "<td class=\"ant-table-cell testid-carServiceColumn\"><div class=\"YNRWQ\"><div class=\"vh5hP\"><span class=\"nnxCT\">AUTOMATION SUBSCRIPTION TIER 65730</span></div></div></td>"
+    },
+    {
+      "index": 6,
+      "text": "",
+      "className": "ant-table-cell",
+      "html": "<td class=\"ant-table-cell\"><div class=\"YNRWQ\"><div class=\"\"><ul class=\"ant-menu ant-menu-root ant-menu-vertical ant-menu-light\" role=\"menu\" tabindex=\"0\" data-menu-list=\"true\" style=\"width: 0px;\"><li class=\"ant-menu-submenu ant-menu-submenu-vertical\" role=\"none\"><div role=\"menuitem\" class=\"ant-menu-submenu-title\" tabindex=\"-1\" aria-expanded=\"false\" aria-haspopup=\"true\" data-menu-id=\"rc-menu-uuid-25042-1-menu\" aria-controls=\"rc-menu-uuid-25042-1-menu-popup\"><span class=\"ant-menu-title-content\"><img id=\"action-button\" src=\"/c1d9443a328ce30336f1c0c0c7abb5cf.svg\" alt=\"dots-icon\" loading=\"lazy\"></span></div></li></ul><div aria-hidden=\"true\" style=\"display: none;\"></div></div></div></td>"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "anticon anticon-star",
+      "ariaLabel": "star",
+      "title": null,
+      "role": "img"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "anticon anticon-star",
+      "ariaLabel": "star",
+      "title": null,
+      "role": "img"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "anticon anticon-star",
+      "ariaLabel": "star",
+      "title": null,
+      "role": "img"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "anticon anticon-star",
+      "ariaLabel": "star",
+      "title": null,
+      "role": "img"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "anticon anticon-star",
+      "ariaLabel": "star",
+      "title": null,
+      "role": "img"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "anticon anticon-star",
+      "ariaLabel": "star",
+      "title": null,
+      "role": "img"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "anticon anticon-star",
+      "ariaLabel": "star",
+      "title": null,
+      "role": "img"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "anticon anticon-star",
+      "ariaLabel": "star",
+      "title": null,
+      "role": "img"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "anticon anticon-star",
+      "ariaLabel": "star",
+      "title": null,
+      "role": "img"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "anticon anticon-star",
+      "ariaLabel": "star",
+      "title": null,
+      "role": "img"
+    }
+  ]
+}
